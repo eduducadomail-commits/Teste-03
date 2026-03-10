@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nacionalidade</title>
+</head>
+<body>
+    <h1>Estrangeiro ou Brasileiro?</h1>
+    Vivendo em <input type="text" name="txtnom" id="txtnom"> 
+    <input type="button" value="Confirmar" onclick="verificar()">
+    <div id="res">
+
+    </div>
+    <script>
+        function verificar() {
+            var txtn = document.querySelector('input#txtnom')
+            console.log(txtn)
+            var res = document.querySelector('div#res')
+            var nac = txtn.value
+            if (nac == 'Brasil') {
+                res.innerHTML = `Você é Brasileiro`
+            } else {
+                res.innerHTML = `Você é Estrangeiro`
+            }
+        }
+    </script>
+</body>
+</html>

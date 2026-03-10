@@ -1,0 +1,31 @@
+body {
+    background-color: rgb(88, 150, 207);
+    font: normal 15pt Arial;
+}
+
+header {
+    color: white;
+    text-align: center; /*Centralizar*/
+    
+}
+
+section {
+    background-color: rgb(255, 255, 255); /* cor do fundo*/
+    border-radius: 10px; /*Borda arredondada*/
+    padding: 15px; /*Altura da linha*/
+    width: 500px; /*Largura da linha*/
+    margin: auto; /*Centralizado*/
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.61) /*Sombra*/
+}
+
+footer {
+    color: white;
+    text-align: center; /*Centralizar*/
+    font-style: italic;
+}
+ 
+div {
+    text-align: center;
+    padding: 8px;
+}
+

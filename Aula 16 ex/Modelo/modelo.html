@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de exercicio</title>
+    <link rel="stylesheet" href="estílo.css">
+</head>
+<body>
+    <header>
+        <h1>Analisador de Números</h1>
+    </header>
+    <section>
+        <div id="adicionar">
+            Número (entre 1 e 100): <input type="number" id="numero" min="1" max="100"> 
+            <input type="button" value="Adicionar" id="adicionar" onclick="adicionar()">
+            <br>
+            <select id="numeros" size="6" style="width: 200px;"></select>
+            <br> <input type="button" value="Finalizar" id="finalizar" onclick="finalizar()">
+        </div>
+        <div id="res">
+            
+        </div>
+    </section>
+    <footer>
+        <p>&copy; Eduducado</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
